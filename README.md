@@ -1,2 +1,30 @@
-# wamdix-lumah-seven-2026-12-26
-LUMAH fictional sample: tasks 2,7,8,9,10,17,22 — consensus, one attempt each, honest scores, publish only above gate
+# لُمعة LUM'AH — المهام السبع (2،7،8،9،10،17،22) · 2026-12-26
+
+علامة خيالية جديدة من الصفر، ليست «نسج» ولا «محور»: نقطة ضوء نحاسية واحدة وخط رفيع يرسمان اللام، أخضر مزرقّ #0B2E2F، رملي #E8DCC8، نحاسي #C47A3A. محاولة واحدة قوية لكل مهمة، بلا حلقات نسخ. النشر فقط فوق 9 (لاندينج فوق 9.5).
+
+## إجماع الفريق قبل التنفيذ — رابط لكل موظف
+- ChatGPT (بحث/نص): APPROVE مشروط — https://chatgpt.com/c/6b2fdc48-a0a4-83eb-9dbb-3b2228d2c129
+- Gemini (تقييم): لم يصوّت، حدّ الاستخدام حتى 8:40م — https://gemini.google.com/app/752cf5400719310e
+- Claude (برمجة): REJECT كما كُتب، يتحول APPROVE بإصلاحات قُبلت (LUM'AH، وسم نموذج، النحاسي لا للنص الصغير، تقييم مستقل) — https://claude.ai/chat/a87ee96d-6f87-3a0a-8201-e63fadb40273 ثم حدّ حتى 8:50م
+- Figma (هوية): مسجّل دخول، لم يُفتح ملف جديد في هذه المحاولة الواحدة — https://www.figma.com/files/team/1716199398694431830/recents-and-sharing/recently-viewed
+- Canva (سوشيال): مسجّل دخول — https://www.canva.com/
+- Adobe (طباعة): لم يُتحقق في هذه الجولة — https://www.adobe.com/
+- GitHub (توثيق): هذا المستودع — https://github.com/osama1751983/wamdix-lumah-seven-2026-12-26
+- LinkedIn: مسجّل دخول — https://www.linkedin.com/in/osama-algharbli-44a611457
+- Magnific (صور): لم يُتحقق في هذه الجولة — https://magnific.ai/
+
+## النتائج والتقييم البصري الصادق (لا نشر تحت البوابة)
+| مهمة | العمل | الدرجة | النشر |
+|---|---|---|---|
+| 2 ستوري عربي | صورة 9:16 مولّدة، عربي سليم، فراغ سفلي وCTA صغير: https://chatgpt.com/c/6b2fdcc4-01b8-83ed-aa1a-6ff13dd9ea02 (حدّ صور ChatGPT وصل حتى الغد) | 8.9 | لا — تحت 9 |
+| 7 كتيّب | قسم في index.html، بطاقات لا صفحات كتيّب حقيقية | 7.6 | لا |
+| 8 كارد | وجهان في index.html، فراغ كبير | 7.8 | لا |
+| 9 مطاعم | عيّنتان بلا شعارات مخترعة وبلا أسعار | 7.4 | لا |
+| 10 ريلز | ستوري بورد شرح أدوات ذكاء اصطناعي، لا فيديو | 7.2 | لا |
+| 17 يوتيوب | مصغّرة ومخطط شرح أدوات، لا فيديو | 7.5 | لا |
+| 22 لاندينج | index.html نموذج بلا دومين، خط نظام وبلا إثبات/أسئلة | 8.4 | لا — تحت 9.5، أُوقف Pages بعد المعاينة |
+
+لم يُنشر شيء على حسابات Wamdix في هذه الجولة، فلا تكرار. واتساب https://wa.me/970567217000 وروابط كل الصفحات داخل index.html: facebook.com/wamdix، instagram/threads @wamdix.design، tiktok @wamdix051983، youtube @wamdix1 و@DesignDailyEnglish، pinterest.com/wamdix، behance.net/osamaalgharabli2، dribbble.com/osama1751983، linkedin osama-algharbli-44a611457.
+
+## تحديث التراكر وملف الإنجاز (يُنسخ محليًا)
+2026-12-26 لُمعة: 2=8.9 لا نشر، 7=7.6، 8=7.8، 9=7.4، 10=7.2، 17=7.5، 22=8.4 لا نشر. الحالة: منفّذة محاولة واحدة، غير منشورة، تنتظر جولة تحسين جديدة لا نسخ.
